@@ -16,7 +16,7 @@ Skills include hands-on work, practical exposure, and areas under active learnin
 - Orbbec Gemini 335 exploration
 - GPS hardware and navigation-related integration
 - Sensor interfacing and data monitoring
-- Point-cloud processing, computer vision and object detection workflows (development / learning)
+- Point-cloud processing, computer vision and object-detection workflows (development / learning)
 
 ## Control, teleoperation & flight systems
 - Joystick-based command input and teleoperation
