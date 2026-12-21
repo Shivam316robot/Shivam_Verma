@@ -35,6 +35,7 @@ I enjoy researching emerging technologies, learning new platforms, testing ideas
 - [Technical skills](SKILLS.md)
 - [Hardware platforms & interfaces](HARDWARE.md)
 - [Learning and R&D roadmap](ROADMAP.md)
+- [Updated LaTeX resume (Overleaf)](Shivam_Verma_Resume.tex)
 - [LaTeX resume for Overleaf](Shivam_Verma_Resume.tex)
 
 ## R&D interests
