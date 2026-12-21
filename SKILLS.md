@@ -60,3 +60,13 @@ Skills below include hands-on work, practical exposure, and areas under active l
 - Researching emerging technologies, learning new platforms, prototyping, testing and evaluating practical applications
 
 *This page intentionally distinguishes hands-on work from exploration and ongoing learning.*
+
+
+## Additional robotics domains
+- LiDAR and RGB-D/depth camera integration exposure
+- GPS hardware and navigation-related workflows
+- Joystick-based control and teleoperation
+- Flight-controller-related robotics hardware
+- NVIDIA Jetson and Raspberry Pi robotics platforms
+- Sensor integration, robot bring-up, Python scripts, ROS 2 workflows
+- Emerging-technology research, prototyping, testing and practical application
