@@ -1,48 +1,52 @@
-# Engineering Projects & Work
+# Engineering Projects & Technical Work
 
-This page summarizes selected work and technical areas. Confidential implementation details, customer information, and proprietary designs are intentionally excluded.
+This page summarizes practical work and current technical areas. Proprietary implementation details and confidential project information are intentionally excluded.
 
-## 1. Industrial driver-card testing and troubleshooting
-**Context:** Addverb Technologies / Bot Valley  
-**Area:** Industrial automation · Embedded electronics · Validation
+## 1. Quadruped robotic actuator testing & validation
+**Context:** XTerra project work at IIT Kanpur  
+**Hardware:** QDD/BLDC actuator systems, Moteus R4.11, Pi3Hat, PDB  
+**Interfaces:** CAN / CAN-FD
+
+- Actuator communication, telemetry and fault-status monitoring.
+- Position-control investigation, motion scaling and gearbox-ratio calculations.
+- Evaluation of position, velocity, torque, voltage and temperature data.
+- Testing workflows, logging and live monitoring improvements.
+
+## 2. Robot platform bring-up and subsystem integration
+**Platforms:** Raspberry Pi 4B, NVIDIA Jetson
+
+- Linux-based robot setup, networking, Ethernet, Wi-Fi and SSH workflows.
+- Integration/testing work across compute, actuator and peripheral subsystems.
+- Python scripts and structured procedures for repeatable setup and diagnostics.
+
+## 3. Robotics sensing and perception integration
+**Hardware areas:** LiDAR, RGB-D/depth camera, RGB/IR, GPS
+
+- Practical work and testing exposure with LiDAR and depth-sensing hardware.
+- RGB, depth and infrared camera stream exploration, including Orbbec Gemini 335.
+- Sensor data monitoring and integration considerations for robotics applications.
+- Point-cloud processing, computer vision and object detection as development interests.
+
+## 4. Joystick, teleoperation and flight-controller-related systems
+- Work across joystick-based command input and robot teleoperation hardware.
+- Integration/testing exposure involving flight-controller-related systems and GPS hardware.
+- Interested in reliable command, sensing and navigation workflows for robotic platforms.
+
+## 5. Industrial driver-card testing and troubleshooting
+**Context:** Addverb Technologies / Bot-Valley
 
 - Tested and troubleshot AT Card and Divert-X Card conveyor driver cards.
-- Debugged embedded circuits, sensors, and control modules.
-- Supported firmware validation and on-site troubleshooting.
-- Worked with UART, I²C, SPI, CAN, and RS-485.
-- Contributed to driver-card test-jig workflows and a CAN jig used with 10+ cards.
+- Debugged embedded circuits, sensors and control modules; supported firmware validation.
+- Worked on robotic shuttle installation, testing, commissioning and field troubleshooting.
+- Contributed to test-jig workflows and a CAN jig used with 10+ cards.
 - Worked on a Python firmware-update automation script.
 
-## 2. Quadruped robotics and actuator integration
-**Context:** XTerra project work at IIT Kanpur  
-**Area:** Robotics · Actuators · Embedded hardware
+## 6. Industrial RS-485 controller
+- Python / PySide6 GUI for RS-485 and Modbus communication.
+- Practical device-testing and communication workflow.
 
-- Working with quadruped robot platforms and their embedded hardware.
-- Hands-on exposure to Raspberry Pi 4B, Pi3Hat, moteus R4.11, PDB, and CAN-FD.
-- Exploring actuator configuration, telemetry, motor control, and system debugging.
-- Working around BLDC and QDD actuator systems.
-
-## 3. Raspberry Pi and Jetson robot bring-up
-**Area:** Linux · Networking · Robotics infrastructure
-
-- Configuring Raspberry Pi OS and NVIDIA Jetson systems for robotics workflows.
-- Working with Ethernet static IP configuration, SSH, Wi-Fi, and device connectivity.
-- Setting up Python environments and debugging Linux-side hardware/software integration.
-
-## 4. RGB-D perception exploration
-**Hardware:** Orbbec Gemini 335  
-**Status:** Exploration / development direction
-
-- Exploring RGB, depth, left-IR, and right-IR streams.
-- Interested in point-cloud visualization, object detection, object colour, and distance estimation.
-- Exploring voice-assisted perception and saving captured results.
-
-## 5. Embedded development toolkit
-**Area:** Microcontrollers · Test automation
-
-- Development and debugging exposure with STM32, ESP32, and Arduino.
-- Using Python for small automation and engineering utilities.
-- Working with common serial and field communication interfaces.
+## 7. Anti-Accidental Smart Helmet — Academic project
+- Sensor-based accident detection concept with emergency alerting and real-time safety monitoring.
 
 ---
-For questions about a particular project, feel free to open an issue or connect through GitHub.
+Project status and depth vary: some areas represent ongoing integration or exploration rather than a completed standalone product.
