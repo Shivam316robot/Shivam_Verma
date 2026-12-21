@@ -50,3 +50,13 @@ This page summarizes practical work and current technical areas. Proprietary imp
 
 ---
 Project status and depth vary: some areas represent ongoing integration or exploration rather than a completed standalone product.
+
+
+## 8. Sensor, navigation and teleoperation systems
+**Areas:** LiDAR · RGB-D/depth camera · GPS · Joystick · Flight-controller-related hardware
+
+- Work with robotics sensing and peripheral hardware as part of integration and testing activities.
+- Explore RGB/depth/IR camera streams and LiDAR-based sensing workflows.
+- Work with joystick command-input and teleoperation hardware.
+- Integrate or test GPS and flight-controller-related systems in robotics contexts.
+- Research emerging technologies and assess practical use through learning, prototyping and validation.
