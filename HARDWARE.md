@@ -31,3 +31,11 @@
 
 ## Notes
 Hardware combinations and project configurations can vary. This page is a high-level summary, not a wiring guide or a disclosure of proprietary system details.
+
+
+## Additional robotics peripherals
+- LiDAR sensors
+- RGB-D / depth cameras and RGB / IR streams
+- GPS hardware
+- Joystick and teleoperation devices
+- Flight-controller-related robotics hardware
