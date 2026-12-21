@@ -41,3 +41,11 @@ I enjoy researching emerging technologies, learning new platforms, testing ideas
 Autonomous and teleoperated robotics, sensor fusion, computer vision, depth perception, LiDAR mapping, navigation, actuator control, edge AI, embedded Linux, and emerging robotics technologies.
 
 > Skills and project areas are described according to practical exposure and ongoing development. Confidential implementation details are intentionally excluded.
+
+
+## Expanded robotics domains
+- **Sensing:** LiDAR, RGB-D/depth cameras, RGB/IR streams, GPS and sensor integration.
+- **Control:** Joystick-based command input, teleoperation and flight-controller-related robotics systems.
+- **Platforms:** Raspberry Pi 4B, Pi3Hat, NVIDIA Jetson, STM32, ESP32 and Arduino.
+- **Engineering workflow:** Python scripts, ROS 2 testing workflows, telemetry, logging, validation and Linux-based robot bring-up.
+- **R&D approach:** Research emerging technologies, learn new platforms, prototype and test concepts, then apply suitable solutions to practical robotics problems.
