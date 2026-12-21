@@ -10,10 +10,13 @@ Robotics and embedded systems professional working across actuator systems, robo
 - **Interfaces:** CAN/CAN-FD, UART, I²C, SPI, RS-485, Modbus, Ethernet, Wi-Fi
 - **Software:** Python scripting, PySide6, ROS 2 workflows, Linux/Ubuntu
 
+**Portfolio:** [GitHub repository](https://github.com/Shivam316robot/Shivam_Verma)  
+**LinkedIn:** [Shivam Verma](https://www.linkedin.com/in/shivam-verma-87a0b1278/)
+
 ## About
 Currently working as a Senior Project Mechanic in robotics and mechatronics project work at the Centre for Mechatronics, IIT Kanpur, for XTerra Robotics on an ISRO project. My work spans actuator testing and validation, robot subsystem integration, telemetry, sensor/control hardware, Raspberry Pi and Jetson platforms, scripts, and testing workflows.
 
-Previously worked as an Apprentice in the Robotics / Embedded Department at Addverb Technologies (Bot-Valley), Noida. Work included AT Card and Divert-X Card testing, embedded circuit and sensor debugging, firmware validation, robotic shuttle deployment, and field troubleshooting.
+Previously worked in the Robotics / Embedded Department (DET) at Addverb Technologies (Bot-Valley), Noida. Work included AT Card and Divert-X Card testing, embedded circuit and sensor debugging, firmware validation, robotic shuttle deployment, and field troubleshooting.
 
 I enjoy researching emerging technologies, learning new platforms, testing ideas, and applying suitable solutions to practical robotics and embedded engineering problems.
 
@@ -35,18 +38,9 @@ I enjoy researching emerging technologies, learning new platforms, testing ideas
 - [Technical skills](SKILLS.md)
 - [Hardware platforms & interfaces](HARDWARE.md)
 - [Learning and R&D roadmap](ROADMAP.md)
-- [Updated LaTeX resume (Overleaf)](Shivam_Verma_Resume.tex)
 - [LaTeX resume for Overleaf](Shivam_Verma_Resume.tex)
 
 ## R&D interests
 Autonomous and teleoperated robotics, sensor fusion, computer vision, depth perception, LiDAR mapping, navigation, actuator control, edge AI, embedded Linux, and emerging robotics technologies.
 
 > Skills and project areas are described according to practical exposure and ongoing development. Confidential implementation details are intentionally excluded.
-
-
-## Expanded robotics domains
-- **Sensing:** LiDAR, RGB-D/depth cameras, RGB/IR streams, GPS and sensor integration.
-- **Control:** Joystick-based command input, teleoperation and flight-controller-related robotics systems.
-- **Platforms:** Raspberry Pi 4B, Pi3Hat, NVIDIA Jetson, STM32, ESP32 and Arduino.
-- **Engineering workflow:** Python scripts, ROS 2 testing workflows, telemetry, logging, validation and Linux-based robot bring-up.
-- **R&D approach:** Research emerging technologies, learn new platforms, prototype and test concepts, then apply suitable solutions to practical robotics problems.
