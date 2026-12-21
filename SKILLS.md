@@ -1,9 +1,9 @@
 # Technical Skills
 
-Skills below include hands-on work, practical exposure, and areas under active learning. They are grouped to make the scope of robotics and embedded work clear without implying expert-level proficiency in every technology.
+Skills include hands-on work, practical exposure, and areas under active learning. Proficiency varies by technology.
 
 ## Robotics, mechatronics & actuation
-- Quadruped robot platforms and robot subsystem integration
+- Quadruped robot platforms and subsystem integration
 - QDD actuators, BLDC motors, actuator testing and validation
 - Moteus R4.11, Pi3Hat, PDB
 - Position, velocity and torque control concepts
@@ -16,10 +16,10 @@ Skills below include hands-on work, practical exposure, and areas under active l
 - Orbbec Gemini 335 exploration
 - GPS hardware and navigation-related integration
 - Sensor interfacing and data monitoring
-- Point-cloud, computer-vision and object-detection workflows (development / learning)
+- Point-cloud processing, computer vision and object detection workflows (development / learning)
 
 ## Control, teleoperation & flight systems
-- Joystick-based robot control and teleoperation interfaces
+- Joystick-based command input and teleoperation
 - Robot control and command-input workflows
 - Flight-controller-related robotics hardware and integration exposure
 - GPS-based navigation concepts
@@ -27,7 +27,7 @@ Skills below include hands-on work, practical exposure, and areas under active l
 ## Embedded systems & electronics
 - STM32, ESP32, Arduino
 - Embedded C and microcontroller development exposure
-- GPIO, sensor interfacing, circuit analysis
+- GPIO, sensor interfacing and circuit analysis
 - Hardware debugging, firmware validation and control-module troubleshooting
 - Industrial robot driver cards: AT Card and Divert-X Card
 
@@ -39,7 +39,7 @@ Skills below include hands-on work, practical exposure, and areas under active l
 
 ## Communication protocols
 - CAN, CAN-FD
-- UART, I²C, SPI
+- UART, I2C, SPI
 - RS-485, Modbus
 - Ethernet and Wi-Fi
 
@@ -60,13 +60,3 @@ Skills below include hands-on work, practical exposure, and areas under active l
 - Researching emerging technologies, learning new platforms, prototyping, testing and evaluating practical applications
 
 *This page intentionally distinguishes hands-on work from exploration and ongoing learning.*
-
-
-## Additional robotics domains
-- LiDAR and RGB-D/depth camera integration exposure
-- GPS hardware and navigation-related workflows
-- Joystick-based control and teleoperation
-- Flight-controller-related robotics hardware
-- NVIDIA Jetson and Raspberry Pi robotics platforms
-- Sensor integration, robot bring-up, Python scripts, ROS 2 workflows
-- Emerging-technology research, prototyping, testing and practical application
