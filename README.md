@@ -1,45 +1,43 @@
 # Shivam Verma
 ### Robotics & Embedded Systems Engineer
 
-I work on embedded electronics, robotics hardware integration, actuator control, debugging, and automation. My experience spans industrial automation and mobile/quadruped robotics platforms.
+Robotics and embedded systems professional working across actuator systems, robot hardware integration, sensing, teleoperation, embedded electronics, Linux platforms, and engineering automation.
 
-- **Focus:** Embedded systems · Robotics · Electronics · Motor/actuator control · Hardware debugging
-- **Platforms:** STM32 · ESP32 · Arduino · Raspberry Pi · NVIDIA Jetson
-- **Interfaces:** CAN / CAN-FD · UART · I²C · SPI · RS-485
+- **Robotics:** Quadruped platforms, QDD/BLDC actuators, motor control, robot bring-up
+- **Sensors:** LiDAR, RGB-D/depth cameras, RGB/IR, GPS, sensor integration
+- **Control:** Joystick interfaces, teleoperation, flight-controller-related systems
+- **Embedded:** STM32, ESP32, Arduino, Raspberry Pi 4B, Pi3Hat, NVIDIA Jetson
+- **Interfaces:** CAN/CAN-FD, UART, I²C, SPI, RS-485, Modbus, Ethernet, Wi-Fi
+- **Software:** Python scripting, PySide6, ROS 2 workflows, Linux/Ubuntu
 
 ## About
-I previously worked as an Apprentice Engineer – Embedded Systems & Robotics with Addverb Technologies / Bot Valley (through Vision India Pvt. Ltd.). My work included driver-card testing and troubleshooting, embedded circuit and sensor debugging, firmware validation, and site support for automation systems.
+Currently working as a Senior Project Mechanic in robotics and mechatronics project work at the Centre for Mechatronics, IIT Kanpur, for XTerra Robotics on an ISRO project. My work spans actuator testing and validation, robot subsystem integration, telemetry, sensor/control hardware, Raspberry Pi and Jetson platforms, scripts, and testing workflows.
 
-Since July 2026, I have been working as a Project Employee for XTerra at IIT Kanpur, contributing to robotics project work. My current learning and engineering focus includes quadruped platforms, QDD actuators, BLDC systems, Raspberry Pi / Pi3Hat integration, CAN communication, and robot bring-up.
+Previously worked as an Apprentice in the Robotics / Embedded Department at Addverb Technologies (Bot-Valley), Noida. Work included AT Card and Divert-X Card testing, embedded circuit and sensor debugging, firmware validation, robotic shuttle deployment, and field troubleshooting.
 
-## Selected engineering work
+I enjoy researching emerging technologies, learning new platforms, testing ideas, and applying suitable solutions to practical robotics and embedded engineering problems.
 
-### Industrial automation — Addverb
-- Tested and troubleshot AT Card and Divert-X Card conveyor driver electronics.
-- Worked on embedded circuits, sensors, control modules, and firmware validation.
-- Worked with UART, I²C, SPI, CAN, and RS-485 communication.
-- Contributed to driver-card test-jig workflows and a CAN test jig supporting 10+ cards.
-- Worked on a Python firmware-update automation workflow.
+## Experience highlights
+### IIT Kanpur / XTerra Robotics
+- QDD/BLDC actuator testing, Moteus R4.11, Pi3Hat, CAN-FD and telemetry.
+- Raspberry Pi 4B and NVIDIA Jetson based robotics workflows, networking and scripts.
+- Integration/testing exposure with LiDAR, RGB-D/depth cameras, GPS, joystick/teleoperation and flight-controller-related hardware.
+- ROS 2 workflows, logging, subsystem validation and technical troubleshooting.
 
-### Robotics — XTerra / IIT Kanpur
-- Working with quadruped robot platforms and actuator systems.
-- Hands-on integration and bring-up exposure with Raspberry Pi 4B, Pi3Hat, moteus R4.11, PDB, and CAN-FD.
-- Working with BLDC / QDD actuator configuration, telemetry, and debugging.
-- Exploring Orbbec Gemini 335 RGB-D / IR sensing and robotics computer-vision workflows.
-
-> Project descriptions distinguish hands-on work from ongoing learning and exploration. Details are kept high-level where project information may be confidential.
-
-## Tools
-Arduino IDE · STM32CubeIDE · STM32CubeProgrammer · EasyEDA · Proteus · Hercules · VS Code · Linux / Ubuntu · Python
+### Addverb Technologies
+- AT Card and Divert-X Card driver-card testing and troubleshooting.
+- Embedded circuits, sensors, control modules and firmware validation.
+- Robotic shuttle installation, testing, commissioning and field support.
+- Driver-card test-jig workflows, CAN test jig for 10+ cards, Python firmware-update automation.
 
 ## Repository guide
-- [Projects](PROJECTS.md)
+- [Projects & technical work](PROJECTS.md)
 - [Technical skills](SKILLS.md)
-- [Hardware and interfaces](HARDWARE.md)
-- [Learning roadmap](ROADMAP.md)
+- [Hardware platforms & interfaces](HARDWARE.md)
+- [Learning and R&D roadmap](ROADMAP.md)
+- [LaTeX resume for Overleaf](Shivam_Verma_Resume.tex)
 
-## Current interests
-Embedded firmware, actuator control, CAN-based robotics, real-time systems, sensor integration, computer vision, and reliable hardware test automation.
+## R&D interests
+Autonomous and teleoperated robotics, sensor fusion, computer vision, depth perception, LiDAR mapping, navigation, actuator control, edge AI, embedded Linux, and emerging robotics technologies.
 
----
-*This portfolio is a work in progress and will be updated as projects mature.*
+> Skills and project areas are described according to practical exposure and ongoing development. Confidential implementation details are intentionally excluded.
